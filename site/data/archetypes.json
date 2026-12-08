@@ -1,0 +1,61 @@
+{
+  "typeToArchetype": {
+    "Manifestor": "Initiator",
+    "Generator": "Doer",
+    "Manifesting Generator": "Multi-Passionate",
+    "Projector": "Guide",
+    "Reflector": "Mirror"
+  },
+  "archetypes": {
+    "Initiator": {
+      "humanDesign": "Manifestor",
+      "intuitionType": "The Spark",
+      "intuitionDescription": "Knowing arrives instantly and complete. No build-up, no second-guessing. If you wait too long to act on it, it fades.",
+      "whatKidNeeds": "Room to decide on their own, without a lot of input up front. Give them the outcome you need and let them get there their own way — over-explaining the \"how\" will make them dig in or shut down. They also need you to trust their instant read on things, even when it looks impulsive. Check in on it and don't override it by default.",
+      "trustingRemedies": "Your first instinct about what your kid needs is usually right. The risk isn't the instinct, it's skipping the one safety check — dosage, age-appropriateness, interactions because pausing feels like losing momentum. Trust the spark, but always pair it with that one check before you act.",
+      "whenToSeeADoctor": "Because you move fast, you're at risk of blowing past warning signs on your way to the next thing. Set yourself a hard rule: if there's no improvement in 48-72 hours, or anything gets worse, stop and get it checked. Don't let your instinct to keep moving override caution.",
+      "rootlyFeature": "Remedies Library",
+      "rootlyFeatureDescription": "It moves at your speed — quick reference, no scrolling through theory, gives you the safety check you need without slowing you down."
+    },
+    "Mirror": {
+      "humanDesign": "Reflector",
+      "intuitionType": "The Slow Reveal",
+      "intuitionDescription": "Knowing unfolds over time and depends heavily on environment. Needs distance and days before the real answer surfaces. Pressure to decide fast makes it worse, not better.",
+      "whatKidNeeds": "Time and a low-pressure environment — no rushing the answer. Their read on things is deeply shaped by the mood of the house, so a calm home does more for their decision-making than any conversation will. Don't mistake their slowness for confusion. Give it real time before stepping in.",
+      "trustingRemedies": "You need real time to know if something's working — don't let anyone, including yourself, rush that. Track it quietly over two weeks instead of judging day-to-day.",
+      "whenToSeeADoctor": "Your patience is a strength, but it can tip into waiting too long. If two full weeks pass with no shift at all, or anything feels like it's declining rather than holding steady, that's the line — go get it checked instead of continuing to wait.",
+      "rootlyFeature": "Symptom Search and Remedies Library",
+      "rootlyFeatureDescription": "A steady, low-pressure space to research and watch things unfold at your own pace, without the noise of a dozen conflicting opinions."
+    },
+    "Guide": {
+      "humanDesign": "Projector",
+      "intuitionType": "The Spoken Knowing",
+      "intuitionDescription": "Clarity comes through saying it out loud. Doesn't fully know until she hears herself say it. Needs to be asked, not told.",
+      "whatKidNeeds": "Someone to talk it through with, out loud, before deciding anything — asked, not told. They don't want to be handed the answer; they want good questions and room to arrive at it themselves. Rushing them to decide before they've talked it out gets you a decision that doesn't stick.",
+      "trustingRemedies": "You won't feel sure until you've said it out loud to someone. Don't make big family health calls silently in your own head — talk it through, even if it's just voice-noting yourself before deciding.",
+      "whenToSeeADoctor": "If you're going back and forth in your own head without landing anywhere, that circling is the sign — not to keep thinking, but to get an outside opinion, professional or otherwise, sooner rather than later.",
+      "rootlyFeature": "Practitioner Q&A and Concierge 1:1",
+      "rootlyFeatureDescription": "Built for exactly your process — you think out loud with a real practitioner instead of getting stuck alone in your head."
+    },
+    "Multi-Passionate": {
+      "humanDesign": "Mani-Gen",
+      "intuitionType": "The Gut Response, Fast Cycle",
+      "intuitionDescription": "Same body-based knowing as the Doer, but it shifts fast. Today's yes can be next week's no. Not flakiness, real-time recalibration.",
+      "whatKidNeeds": "Permission to change their mind without a lecture about follow-through. Their shifting isn't a character flaw, it's how they process. What actually helps: name a natural stopping point in advance (\"let's try this for 7 days\") so a change of direction feels like a plan, not a failure.",
+      "trustingRemedies": "Your biggest risk is switching before something's had a real chance to work. Give any single remedy a full 10-14 day cycle before you let your gut talk you into the next thing. Write the start and end date down so you can't quietly talk yourself out of it early and track your change in symptoms.",
+      "whenToSeeADoctor": "If you've cycled through three or more things in quick succession with no real improvement, that's not a sign to try a fourth. It's a sign to get an actual professional read on what's going on before you keep guessing.",
+      "rootlyFeature": "Core Programs",
+      "rootlyFeatureDescription": "Three months of built-in structure and practitioner check-ins that keep you on one path even when your instinct wants to pivot — someone else is tracking progress so you don't have to trust your fast-cycling gut alone."
+    },
+    "Doer": {
+      "humanDesign": "Generator",
+      "intuitionType": "The Gut Response",
+      "intuitionDescription": "Felt physically, a clear yes or no in the body. Reliable in the moment, but only shows up when you actually ask the question.",
+      "whatKidNeeds": "A real yes/no question they can answer in their body, not an open-ended ask. \"Do you want to try X\" lands better than \"what do you think we should do.\" They also need permission to say no clearly without guilt — their gut is trustworthy, and second-guessing it teaches them to stop listening to themselves.",
+      "trustingRemedies": "When you ask your body \"is this working,\" you'll get a real answer — but you have to actually give it 5-7 days before you ask. Don't let impatience masquerade as your gut talking.",
+      "whenToSeeADoctor": "Your gut is tuned to \"is this helping,\" not \"is this dangerous.\" If a symptom doesn't match what you'd expect, or your usually-clear gut goes quiet or uncertain instead of giving you a straight answer, that's your cue — stop guessing and get a professional read.",
+      "rootlyFeature": "Practitioner Q&A",
+      "rootlyFeatureDescription": "A 48-hour-guaranteed way to gut-check your instinct against a real practitioner without slowing your process down much."
+    }
+  }
+}

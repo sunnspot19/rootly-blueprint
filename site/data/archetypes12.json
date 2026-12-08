@@ -1,0 +1,170 @@
+{
+  "Intuitive Nurturer": {
+    "tagline": "You feel it before you can explain it.",
+    "motif": "heart",
+    "description": "You pick up on what the people around you need, often before they say a word. Caring is how you naturally move through the world. Your gift is noticing. Your work is learning to trust what you notice and to look after yourself with the same attention.",
+    "strengths": [
+      ["Reading the room", "You notice shifts in mood, energy and routine, and you take them seriously."],
+      ["Steady comfort", "People settle around you. You make a place feel safe."],
+      ["Following your gut with care", "Your first impressions give you a real starting point to check out."]
+    ],
+    "blind": "Taking responsibility for everyone else's needs until yours go to the bottom of the list.",
+    "practice": "For the next three days, when you notice a gut feeling about something small, write it down in one line. At the end of the week, look at which ones held up.",
+    "question": "What is one thing I've been sensing lately that I haven't said out loud yet?",
+    "affirmation": "I can trust what I notice and still make room for my own needs."
+  },
+  "Researcher": {
+    "tagline": "You want to understand it before you trust it.",
+    "motif": "lens",
+    "description": "You like to know the why. You read, compare and look for the original source. When you finally decide, you stand on solid ground. Your gift is thoroughness. Your work is knowing when you have enough to decide.",
+    "strengths": [
+      ["Asking good questions", "You don't settle for the first answer, and you know what to ask next."],
+      ["Telling sources apart", "You notice the difference between a claim, a study and an opinion."],
+      ["Building a full picture", "You gather from several angles, so your decisions rest on more than one voice."]
+    ],
+    "blind": "Researching because of uncertainty rather than curiosity.",
+    "practice": "Next time you dive into a topic, write down the one question you actually want answered before you start. When you can answer it, pause and decide what you'll do with it.",
+    "question": "Am I researching because I'm curious, or because I'm hoping the next article will make me feel sure?",
+    "affirmation": "I can be curious and still decide."
+  },
+  "Root-Cause Explorer": {
+    "tagline": "You don't stop at the surface answer.",
+    "motif": "roots",
+    "description": "You wonder what's underneath. When something doesn't add up, you keep digging until the pieces fit. Your gift is depth. Your work is staying patient when the answer isn't clear yet.",
+    "strengths": [
+      ["Connecting the dots", "You notice patterns across things that look unrelated."],
+      ["Staying with hard questions", "You don't need a quick fix to feel okay."],
+      ["Noticing what's missing", "You see the gap in a story that others skip over."]
+    ],
+    "blind": "Feeling uncomfortable with an answer that isn't complete yet.",
+    "practice": "Pick one question you've been turning over. Write what you know, what you don't know and what you could learn this week. Leave the rest for later.",
+    "question": "What can I accept not knowing yet, while I keep looking?",
+    "affirmation": "I can look deeper and still be at peace with what I don't know yet."
+  },
+  "Earth Healer": {
+    "tagline": "You're drawn to what's simple, natural and real.",
+    "motif": "leaf",
+    "description": "You feel most like yourself when you're close to nature, food, routines and rest that feel honest. Your gift is groundedness. Your work is staying curious about what works for you instead of what looks right.",
+    "strengths": [
+      ["Connection with nature", "Time outside and with real food and plants brings you back to yourself."],
+      ["Patience with process", "You know good things take time and you let them."],
+      ["Simple, steady habits", "You build small routines that you can keep."]
+    ],
+    "blind": "Assuming something has to be natural to be worth considering, or that you have to choose one side.",
+    "practice": "Choose one natural habit you already love and notice how you feel when you do it. Write down what you actually observe, not what you hope it does.",
+    "question": "What do I genuinely notice in myself, and what am I hoping to be true?",
+    "affirmation": "I can honor what feels natural and stay open to what's true."
+  },
+  "Spiritual Healer": {
+    "tagline": "You tune in to what words can't hold.",
+    "motif": "moon",
+    "description": "You feel your way through life. Quiet, meaning and a sense of something bigger shape how you care for yourself and others. Your gift is presence. Your work is grounding what you sense in things you can check.",
+    "strengths": [
+      ["Presence", "You slow down enough to feel what's happening in you and around you."],
+      ["Meaning-making", "You find a thread of meaning in hard stretches."],
+      ["Sensitivity", "You pick up on atmosphere and emotion that others miss."]
+    ],
+    "blind": "Absorbing everyone's feelings and mistaking them for your own.",
+    "practice": "Once a day, pause and ask, 'Is this feeling mine?' Name where it came from, then take three slow breaths.",
+    "question": "What do I need to feel steady again, and who or what can help me with that?",
+    "affirmation": "I can stay open and keep my own center."
+  },
+  "Independent Thinker": {
+    "tagline": "You think for yourself, even when it's quiet.",
+    "motif": "arrow",
+    "description": "You don't take things at face value just because someone with a title said them. You weigh them, test them and decide. Your gift is independence. Your work is remembering that thinking for yourself doesn't mean doing it alone.",
+    "strengths": [
+      ["Original thinking", "You see options others haven't considered."],
+      ["Questioning authority respectfully", "You can disagree without needing a fight."],
+      ["Owning your choices", "When you decide, it's yours."]
+    ],
+    "blind": "Confusing personal independence with having to do everything alone.",
+    "practice": "Pick one decision this week and ask one trusted person for their view. Notice what you take, what you leave and how it feels to be supported.",
+    "question": "Where could asking for support make my own thinking stronger?",
+    "affirmation": "I think for myself, and I'm allowed to lean on others."
+  },
+  "Wise Guide": {
+    "tagline": "You've learned it by living it.",
+    "motif": "compass",
+    "description": "Other people turn to you for perspective. You make sense of experience and help it land. Your gift is perspective. Your work is letting yourself be guided too.",
+    "strengths": [
+      ["Seeing the big picture", "You step back and see where things fit."],
+      ["Learning from experience", "You turn what happened into something useful."],
+      ["Helping others find their footing", "You can say the hard thing kindly."]
+    ],
+    "blind": "Feeling pressured to have every answer.",
+    "practice": "The next time someone asks for your opinion, answer with a question first. Notice how it feels not to have the answer ready.",
+    "question": "Where in my life am I the guide, and where do I need a guide?",
+    "affirmation": "I don't need every answer to be someone worth turning to."
+  },
+  "Protector": {
+    "tagline": "You show up when it matters.",
+    "motif": "shield",
+    "description": "When someone you love needs backup, you step in. You speak up, ask the hard question and keep going. Your gift is advocacy. Your work is protecting yourself too, and trusting that you don't have to fight every battle.",
+    "strengths": [
+      ["Advocacy", "You find your voice when it counts."],
+      ["Courage", "You're willing to ask the question that makes the room go quiet."],
+      ["Loyalty", "Your people know you're on their side."]
+    ],
+    "blind": "Struggling to express concerns calmly when you're worried.",
+    "practice": "Before your next important conversation, write your top three questions on a card. Say the first one out loud before you go in.",
+    "question": "What would I say if I knew I'd be listened to?",
+    "affirmation": "I can be strong and still ask for help."
+  },
+  "Grounded Practitioner": {
+    "tagline": "You make it work in real life.",
+    "motif": "stones",
+    "description": "You like what's practical, steady and doable. You turn good ideas into routines that survive a busy week. Your gift is follow-through. Your work is allowing good enough to be good.",
+    "strengths": [
+      ["Consistency", "You build habits that last past the first week."],
+      ["Practical judgment", "You can tell what's realistic for your life."],
+      ["Steady presence", "People rely on you to follow through."]
+    ],
+    "blind": "Feeling pressure to make the perfect decision.",
+    "practice": "Choose one low-stakes choice this week and decide in under five minutes. Notice how it feels to be okay with 'good enough.'",
+    "question": "What would I choose if I knew there was no perfect option?",
+    "affirmation": "A good decision made with care is enough."
+  },
+  "Embodied Explorer": {
+    "tagline": "Your body has an opinion.",
+    "motif": "spiral",
+    "description": "You learn by doing, trying and feeling what fits. You know a yes or a no before you can say why. Your gift is responsiveness. Your work is giving yourself time to tell excitement from a real answer.",
+    "strengths": [
+      ["Trial and learning", "You figure out what works by trying it."],
+      ["Quick response", "You notice your reaction in the moment."],
+      ["Energy and enthusiasm", "You bring life to what you care about."]
+    ],
+    "blind": "Mistaking a quick reaction for a clear answer.",
+    "practice": "When something comes up this week, notice your first reaction, then pause for a full day. Note whether it stays the same.",
+    "question": "What's my body telling me, and what does it need me to check?",
+    "affirmation": "I can listen to my body and give myself time to understand it."
+  },
+  "Community Connector": {
+    "tagline": "You learn best with people.",
+    "motif": "circles",
+    "description": "You gather, share and compare notes. Your best ideas come from conversation, and so does your confidence. Your gift is connection. Your work is making sure the loudest voice in the circle isn't yours or anyone else's but your own.",
+    "strengths": [
+      ["Building trust", "People feel comfortable opening up to you."],
+      ["Sharing knowledge", "You pass along what you learn and make it easy to follow."],
+      ["Bringing people together", "You make a circle where everyone feels welcome."]
+    ],
+    "blind": "Seeking external reassurance before acknowledging your own preferences.",
+    "practice": "Before you ask anyone for their opinion this week, write down what you think first. Then compare.",
+    "question": "What do I already think, before anyone else weighs in?",
+    "affirmation": "My voice belongs in the circle."
+  },
+  "Authentic Alchemist": {
+    "tagline": "You're turning what you inherited into what's true.",
+    "motif": "triangle",
+    "description": "You're questioning what you were taught and deciding what to keep. It can feel uncomfortable, and it's also how you become more yourself. Your gift is honesty. Your work is being gentle with yourself while things change.",
+    "strengths": [
+      ["Honest self-reflection", "You're willing to look at what no longer fits."],
+      ["Transforming experience", "You turn hard seasons into something you can use."],
+      ["Living your values", "You want your choices to match who you are."]
+    ],
+    "blind": "Feeling uncomfortable changing previously held beliefs.",
+    "practice": "Write down one belief you inherited about health or caring for others. Ask: where did it come from, and does it still feel true for me?",
+    "question": "Which belief am I ready to look at again, with kindness?",
+    "affirmation": "I'm allowed to change my mind and still be me."
+  }
+}

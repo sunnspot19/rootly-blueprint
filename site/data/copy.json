@@ -1,0 +1,163 @@
+{
+  "authority": {
+    "Emotional": "Your clarity comes in waves. For decisions that aren't urgent, give yourself time, and notice how you feel once the wave has settled. If something feels urgent or worrying, get it checked now.",
+    "Sacral": "Your body answers before your head does. Ask yourself a simple yes-or-no question and notice the pull. Then check it against the facts.",
+    "Splenic": "Your first instinct is quiet and it only speaks once. Notice it, don't argue yourself out of it, and then look into it.",
+    "Self-projected": "You find out what you think by hearing yourself say it. Talk it through with someone safe and listen to your own words.",
+    "Mental / environmental": "You need the right room and the right people to hear yourself clearly. Talk it out in a few different places before you decide.",
+    "Lunar": "Your clarity takes about a month. For non-urgent decisions, give yourself a full lunar cycle and notice what stays the same. Anything urgent doesn't wait. Get it checked now.",
+    "Ego manifested": "You decide by what you actually want and can commit to. If you can't back a plan with your whole heart, it isn't a yes yet.",
+    "Ego projected": "You decide by what you actually want and can commit to. If you can't back a plan with your whole heart, it isn't a yes yet."
+  },
+  "north": {
+    "Aries": "You're here to trust yourself and speak up first. Question the plan that doesn't sit right, even when someone else sounds sure.",
+    "Taurus": "You're here to slow down and trust what's simple and steady. Question the urge to overhaul everything and ask what your body and your family actually need.",
+    "Gemini": "You're here to stay curious and ask the questions. Question the one big answer and let yourself gather more than one view.",
+    "Cancer": "You're here to follow your instincts about home and your people. Question whether you always have to be the strong one.",
+    "Leo": "You're here to step forward and trust your own heart. Question the voice that says the group knows better than you.",
+    "Virgo": "You're here to get practical. Question what's vague, ask for the details, and build small routines your family can actually keep.",
+    "Libra": "You're here to listen as much as you lead. Question whether you have to do it all alone, and let your people weigh in.",
+    "Scorpio": "You're here to go deeper and question the surface story. Ask what's underneath, even when it's uncomfortable.",
+    "Sagittarius": "You're here to question the rules you were handed and find what you actually believe. Your own research counts.",
+    "Capricorn": "You're here to take your own authority. Question the urge to wait for permission and own your calls for your family.",
+    "Aquarius": "You're here to think differently and be okay with it. Question what everyone else does just because everyone does it.",
+    "Pisces": "You're here to trust what you can't fully explain. Question whether the numbers are the only thing that counts."
+  },
+  "south": {
+    "Aries": "Your comfort zone is doing it yourself and charging ahead. It works, but it can leave no room for anyone to help.",
+    "Taurus": "Your comfort zone is keeping things the same. What's familiar feels safe, even when it's stopped working.",
+    "Gemini": "Your comfort zone is collecting information. It can keep you reading when it's time to decide.",
+    "Cancer": "Your comfort zone is caring for everyone else first. It's what you know, and it can leave you last on the list.",
+    "Leo": "Your comfort zone is being the center of it. It feels good, and it can make asking for help hard.",
+    "Virgo": "Your comfort zone is fixing and perfecting. It can keep you busy so you don't have to trust the bigger picture.",
+    "Libra": "Your comfort zone is keeping the peace. You go along to avoid friction and drop your own opinion.",
+    "Scorpio": "Your comfort zone is intensity and control. It can make letting things go feel unsafe.",
+    "Sagittarius": "Your comfort zone is believing the big idea and moving on. It can skip over the details that matter.",
+    "Capricorn": "Your comfort zone is following the plan and the experts. It's safe, but it can quiet your own voice.",
+    "Aquarius": "Your comfort zone is staying detached and thinking it through alone. It can keep you from feeling the answer.",
+    "Pisces": "Your comfort zone is going with the flow. It can mean waiting for things to sort themselves out."
+  },
+  "labels": {
+    "type": {
+      "Manifestor": "Manifestor",
+      "Generator": "Generator",
+      "Manifesting Generator": "Manifesting Generator",
+      "Projector": "Projector",
+      "Reflector": "Reflector"
+    }
+  },
+  "moonKnow": {
+    "Aries": "Your feelings show up fast and in your body. Give them a minute before you act on them.",
+    "Taurus": "You know through steadiness. When something feels off, it's usually because your routine or comfort got disturbed.",
+    "Gemini": "You work out what you feel by talking and reading. Putting it into words is how it becomes clear.",
+    "Cancer": "You absorb the mood around you. Noticing which feelings are yours is part of knowing.",
+    "Leo": "You know when something matters because it moves your heart. Pride and warmth are your clues.",
+    "Virgo": "You notice small details first. Worry can show up as checking, so it helps to separate noticing from fixing.",
+    "Libra": "Tension around you registers fast. You often know something is off when the balance shifts.",
+    "Scorpio": "You feel things deeply and privately. Your intensity is usually pointing at something that deserves attention.",
+    "Sagittarius": "You know through space and perspective. A walk or a change of scenery often brings clarity.",
+    "Capricorn": "You hold your feelings together and think them through. Noticing them before you plan is part of knowing.",
+    "Aquarius": "You step back to think your feelings through. Tell people you're processing so it doesn't read as distance.",
+    "Pisces": "You pick up on what's beneath the surface. Quiet time helps you separate your feelings from everyone else's."
+  },
+  "moonNurture": {
+    "Aries": "You care by acting. You're quick to step in, and you do best when you also stop to ask what someone actually wants.",
+    "Taurus": "You care through comfort and routine. Good food, rest and a calm space are how you show love.",
+    "Gemini": "You care by talking, explaining and staying curious about what's going on for others.",
+    "Cancer": "You care by instinct. You feel what others need and you want them safe. Remember to be on your own list.",
+    "Leo": "You care with warmth and generosity. You want the people you love to feel seen.",
+    "Virgo": "You care through details. You track what helps, plan ahead and quietly take care of the small things.",
+    "Libra": "You care by keeping things fair and peaceful. You weigh everyone's needs, and it helps to include your own.",
+    "Scorpio": "You care deeply and protectively. You show up fully for the few people you let in.",
+    "Sagittarius": "You care by encouraging. You bring optimism, fresh air and room to explore.",
+    "Capricorn": "You care by providing. You plan, you show up and you take responsibility. You're allowed to rest.",
+    "Aquarius": "You care by respecting people's independence. You give space and think about what would actually help.",
+    "Pisces": "You care by feeling with people. Your compassion is big, so build in time to recharge."
+  },
+  "mercury": {
+    "Aries": "You like to jump in and learn as you go. Short, direct information works best.",
+    "Taurus": "You learn steadily and prefer to take your time. You trust what you can see, touch and test.",
+    "Gemini": "You like variety. You gather from many sources and enjoy comparing perspectives.",
+    "Cancer": "You learn best when you feel safe and connected to the topic. Stories and personal experience stick.",
+    "Leo": "You learn best when you're engaged and enthusiastic. You like to share what you find.",
+    "Virgo": "You like details, lists and clear sources. You enjoy sorting what's useful from what isn't.",
+    "Libra": "You like to weigh sides and talk things through. A good conversation helps you think.",
+    "Scorpio": "You research deeply and privately, and you keep going until you get to the real answer.",
+    "Sagittarius": "You love big questions and exploring many viewpoints. You learn through discovery.",
+    "Capricorn": "You like structure and credible sources. You learn step by step and build on what you know.",
+    "Aquarius": "You enjoy unconventional ideas and testing them for yourself. You learn by questioning.",
+    "Pisces": "You absorb information intuitively. Images, stories and quiet time help it sink in."
+  },
+  "theme": {
+    "Aries": "acting first and learning as you go",
+    "Taurus": "steadiness and trusting what's proven",
+    "Gemini": "curiosity and gathering many views",
+    "Cancer": "caring by instinct and feeling deeply",
+    "Leo": "warmth, heart and wanting to be seen",
+    "Virgo": "details, discernment and practical care",
+    "Libra": "fairness, balance and weighing options",
+    "Scorpio": "depth and looking beneath the surface",
+    "Sagittarius": "big questions and your own truth",
+    "Capricorn": "responsibility, structure and follow-through",
+    "Aquarius": "independent thinking",
+    "Pisces": "sensitivity and intuition"
+  },
+  "typeNurture": {
+    "Generator": "Your energy builds when you respond to what excites you. Caring works best when you say yes to what feels right and no to the rest.",
+    "Manifesting Generator": "You move fast and like to try things. Caring works best when you respond, then tell people what you're doing.",
+    "Projector": "You see people and systems clearly. Your care lands best when someone asks for it, and you protect your rest.",
+    "Manifestor": "You like to start things and move on your own. Caring works best when you let the people around you know what's coming.",
+    "Reflector": "You take in the mood of the whole room. Caring works best when you give yourself time and space before big decisions."
+  },
+  "typeLabel": {
+    "Generator": "Generator",
+    "Manifesting Generator": "Manifesting Generator",
+    "Projector": "Projector",
+    "Manifestor": "Manifestor",
+    "Reflector": "Reflector"
+  },
+  "profileLine": {
+    "1": "investigating until you feel solid",
+    "2": "a natural knack that comes out in quiet time",
+    "3": "trying things and adjusting",
+    "4": "people you trust",
+    "5": "being the one others look to for answers",
+    "6": "lived experience, then passing it on"
+  },
+  "q2echo": {
+    "secondguess": "You said you second-guess yourself. That's what this is for: noticing what you think before anyone else weighs in.",
+    "conflicting": "You said conflicting information overwhelms you. It helps to decide in advance what you're looking for before you read more.",
+    "intimidated": "You said authority figures can feel intimidating. Writing your questions down before an appointment can help you feel prepared.",
+    "perfect": "You said the pressure to make the perfect decision is hard. Most choices don't need to be perfect. They need to be considered.",
+    "trustworthy": "You said finding trustworthy information is hard. Noticing where a claim comes from is a skill you can build.",
+    "selfcare": "You said it's hard to take care of yourself while caring for everyone else. Small, regular pauses count.",
+    "other": "You said something else is in the way. That's worth giving a few minutes of your own attention."
+  },
+  "who": {
+    "mother": {
+      "people": "your kids and family",
+      "nurture": "With your kids,",
+      "learn": "your family's wellness"
+    },
+    "expecting": {
+      "people": "your baby and your family",
+      "nurture": "As you prepare for your baby,",
+      "learn": "your pregnancy and your family's wellness"
+    },
+    "caregiver": {
+      "people": "the people you care for",
+      "nurture": "With the people you care for,",
+      "learn": "the wellness of the people you care for"
+    },
+    "self": {
+      "people": "yourself",
+      "nurture": "With yourself,",
+      "learn": "your own wellness"
+    },
+    "skip": {
+      "people": "yourself and the people you love",
+      "nurture": "With yourself and the people you love,",
+      "learn": "wellness"
+    }
+  }
+}
