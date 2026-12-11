@@ -55,5 +55,15 @@
   "Mercury": "How do I learn best?",
   "North Node": "What new possibility interests me?",
   "Ascendant": "How do I enter unfamiliar situations?"
+ },
+ "authorityAsk": {
+  "Emotional": "How does my perspective change over time?",
+  "Sacral": "What feels like a genuine yes?",
+  "Splenic": "What did I notice and what can I verify?",
+  "Ego manifested": "What am I willing to commit to?",
+  "Ego projected": "What do I actually want?",
+  "Self-projected": "What do I hear myself saying?",
+  "Mental / environmental": "Who helps me think clearly?",
+  "Lunar": "What changes as I revisit this?"
  }
 }

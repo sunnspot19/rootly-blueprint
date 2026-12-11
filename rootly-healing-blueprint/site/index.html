@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discover Your Healing Archetype | Rootly</title>
+<meta name="description" content="What do your birth chart and Human Design reveal about how you nurture, heal, learn and trust yourself? Free and personalized.">
+<meta property="og:title" content="Discover Your Healing Archetype">
+<meta property="og:description" content="How do you nurture, heal, learn and trust yourself? Free, personalized, uniquely yours.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="https://rootlywellness.com" aria-label="Rootly">Rootly</a></header>
+
+<main>
+  <section id="intro" class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Birth chart × Human Design</p>
+      <h1>Discover Your <em>Healing</em> Archetype</h1>
+      <p class="sub">What do your birth chart and Human Design reveal about how you nurture, heal, learn and trust yourself?</p>
+      <p class="sub">Whether you're the mom who researches everything, the one who instinctively senses when something feels off, or the one who's beginning to question everything she once believed, your approach to wellness and self-discovery is uniquely yours. Discover what that might look like.</p>
+      <button id="start" class="btn" type="button">Discover My Healing Archetype</button>
+      <p class="fine left">Free. Personalized. Uniquely yours.</p>
+    </div>
+    <div class="hero-art"><div id="hero-wheel" aria-hidden="true"></div></div>
+  </section>
+
+  <section id="about" class="info">
+    <h2>What you'll discover</h2>
+    <ul class="ticks">
+      <li>Your personal healing archetype.</li>
+      <li>Three natural strengths you may bring to wellness and caregiving.</li>
+      <li>How you might experience intuition and inner knowing.</li>
+      <li>How you naturally learn, question and explore information.</li>
+      <li>One personalized insight to help you reconnect with yourself.</li>
+    </ul>
+    <p>You don't need to know anything about astrology or Human Design. Just enter your birth information, answer a few questions, and discover a new perspective on yourself.</p>
+    <p class="fine left">Astrology and Human Design are symbolic self-reflection frameworks. They are not scientifically validated medical or personality assessments.</p>
+  </section>
+
+  <section id="flow" class="formwrap" hidden aria-labelledby="flow-h">
+    <div class="progress" role="progressbar" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1" aria-label="Progress">
+      <span class="bar"><i id="bar"></i></span>
+      <span id="progress-text">Step 1 of 3</span>
+    </div>
+    <form id="blueprint-form" class="form" novalidate>
+      <div class="step" data-step="1">
+        <h2 id="flow-h">Let's get to know you</h2>
+        <div class="grid">
+          <label>Your first name<input name="name" required autocomplete="given-name"></label>
+          <label>Date of birth<input type="date" name="date" required min="1900-01-01"></label>
+          <label>Time of birth<input type="time" name="time" required></label>
+        </div>
+        <fieldset class="radios">
+          <legend class="sr">How sure are you of your birth time?</legend>
+          <label><input type="radio" name="timeMode" value="exact" checked> Exact time</label>
+          <label><input type="radio" name="timeMode" value="estimate"> It's an estimate</label>
+          <label><input type="radio" name="timeMode" value="unknown"> I don't know it</label>
+        </fieldset>
+        <label class="wide">Birth city and country
+          <div class="combo"><input id="place" name="place" role="combobox" aria-expanded="false" aria-controls="place-list" autocomplete="off" placeholder="Start typing a city, e.g. Boston, MA" required><ul id="place-list" role="listbox" hidden></ul></div><small>Pick from the list. Can't find your town? Choose the nearest larger city.</small>
+          <small>If yours is tiny and not listed, pick the nearest town. It makes almost no difference.</small>
+        </label>
+        <p class="fine left">Why we ask for your birth time: it sets your Rising sign, your Human Design authority and your profile. If you don't know it, you'll still get a meaningful reading from your date and place. A few parts will be left out, and I'll tell you which.</p>
+        <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="nav"><button class="btn next" type="button">Next</button></div>
+      </div>
+
+      <div class="step" data-step="2" hidden>
+        <h2>Tell us a little about yourself</h2>
+        <fieldset class="q"><legend>When you have a question about your health or your family's health, what do you naturally gravitate toward?</legend>
+          <label><input type="radio" name="q1" value="research" required> Researching everything I can.</label>
+          <label><input type="radio" name="q1" value="instinct"> Noticing my initial instincts and then exploring further.</label>
+          <label><input type="radio" name="q1" value="trust"> Asking someone I trust.</label>
+          <label><input type="radio" name="q1" value="beneath"> Looking at what might be happening beneath the surface.</label>
+          <label><input type="radio" name="q1" value="natural"> Exploring natural or holistic perspectives.</label>
+          <label><input type="radio" name="q1" value="overwhelmed"> I often feel overwhelmed and don't know where to start.</label>
+        </fieldset>
+        <fieldset class="q"><legend>What do you struggle with most when making wellness decisions?</legend>
+          <label><input type="radio" name="q2" value="secondguess" required> Second-guessing myself.</label>
+          <label><input type="radio" name="q2" value="conflicting"> Feeling overwhelmed by conflicting information.</label>
+          <label><input type="radio" name="q2" value="intimidated"> Feeling intimidated by authority figures.</label>
+          <label><input type="radio" name="q2" value="perfect"> Feeling pressure to make the perfect decision.</label>
+          <label><input type="radio" name="q2" value="trustworthy"> Finding trustworthy information.</label>
+          <label><input type="radio" name="q2" value="selfcare"> Taking care of myself while caring for everyone else.</label>
+          <label><input type="radio" name="q2" value="other"> Something else.</label>
+        </fieldset>
+        <fieldset class="q"><legend>What would you most love to discover about yourself? <small>Pick as many as you like.</small></legend>
+          <label><input type="checkbox" name="q3" value="intuition"> How to connect with my intuition.</label>
+          <label><input type="checkbox" name="q3" value="trustself"> How to trust myself more.</label>
+          <label><input type="checkbox" name="q3" value="caregiving"> How to understand my natural caregiving style.</label>
+          <label><input type="checkbox" name="q3" value="learn"> How I best learn and make decisions.</label>
+          <label><input type="checkbox" name="q3" value="natural"> How to explore natural wellness.</label>
+          <label><input type="checkbox" name="q3" value="question"> How to question beliefs I've always accepted.</label>
+          <label><input type="checkbox" name="q3" value="authentic"> How to live more authentically.</label>
+        </fieldset>
+        <fieldset class="q"><legend>Which best describes you?</legend>
+          <label><input type="radio" name="q4" value="mother" required> Mother.</label>
+          <label><input type="radio" name="q4" value="expecting"> Expecting mother.</label>
+          <label><input type="radio" name="q4" value="caregiver"> Caregiver.</label>
+          <label><input type="radio" name="q4" value="self"> Exploring my own personal wellness.</label>
+          <label><input type="radio" name="q4" value="skip"> Prefer not to say.</label>
+        </fieldset>
+        <div class="nav"><button class="btn ghost back" type="button">Back</button><button class="btn next" type="button">Next</button></div>
+      </div>
+
+      <div class="step" data-step="3" hidden>
+        <h2>Your personal healing archetype is almost ready.</h2>
+        <p>Enter your email to see it. You can come back to it whenever you need a little reminder of who you are.</p>
+        <label class="wide">Your email<input type="email" name="email" required autocomplete="email"></label>
+        <label class="check"><input type="checkbox" name="marketing"> Yes, send me occasional notes from Sunny and Rootly. I can unsubscribe anytime. <small>(Optional. Leave it unchecked and your email is only used to save your result.)</small></label>
+        <p class="fine left">Your birth details are worked out in your browser and are not saved. We store your email and your archetype so we can follow up if you asked us to. See Rootly's <a href="https://rootlywellness.com/privacy" target="_blank" rel="noopener">privacy policy</a>.</p>
+        <div class="nav"><button class="btn ghost back" type="button">Back</button><button id="go" class="btn" type="submit">Show my healing archetype</button></div>
+      </div>
+    </form>
+  </section>
+
+  <div id="out"></div>
+</main>
+
+<footer class="foot"><p>© Rootly. Astrology and Human Design are frameworks for reflection, not medical advice.</p></footer>
+<script src="app.js" defer></script>
+</body>
+</html>

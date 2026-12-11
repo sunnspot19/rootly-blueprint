@@ -1,0 +1,69 @@
+{
+ "signs": {
+  "Aries": {
+   "lens": "Initiative, autonomy, advocacy; explore rushing",
+   "ask": "Where could I speak up clearly without rushing?"
+  },
+  "Taurus": {
+   "lens": "Sensory preferences, nourishment, stability; explore resistance to change",
+   "ask": "What helps me feel grounded?"
+  },
+  "Gemini": {
+   "lens": "Curiosity, conversation, multiple perspectives; explore information overload",
+   "ask": "Which question would clarify this?"
+  },
+  "Cancer": {
+   "lens": "Home, belonging, nurturing; explore overresponsibility",
+   "ask": "What care do I need as well?"
+  },
+  "Leo": {
+   "lens": "Expression, confidence, joy; explore approval seeking",
+   "ask": "What would I express without needing applause?"
+  },
+  "Virgo": {
+   "lens": "Discernment, details, routines; explore perfectionism",
+   "ask": "What is useful enough rather than perfect?"
+  },
+  "Libra": {
+   "lens": "Reciprocity, fairness, collaboration; explore appeasement",
+   "ask": "What do I think before asking others?"
+  },
+  "Scorpio": {
+   "lens": "Depth, trust, transformation; explore fixation",
+   "ask": "What assumption deserves investigation?"
+  },
+  "Sagittarius": {
+   "lens": "Philosophy, exploration, meaning; explore overgeneralization",
+   "ask": "What evidence might change my view?"
+  },
+  "Capricorn": {
+   "lens": "Structure, responsibility, sustainable effort; explore rigid duty",
+   "ask": "Which responsibility can I renegotiate?"
+  },
+  "Aquarius": {
+   "lens": "Independent perspectives, collective ideas; explore reflexive opposition",
+   "ask": "Am I questioning thoughtfully or reacting?"
+  },
+  "Pisces": {
+   "lens": "Imagination, compassion, reflection; explore blurred boundaries",
+   "ask": "What have I observed versus imagined?"
+  }
+ },
+ "planetAsk": {
+  "Sun": "When do I feel most like myself?",
+  "Moon": "What helps me feel supported?",
+  "Mercury": "How do I learn best?",
+  "North Node": "What new possibility interests me?",
+  "Ascendant": "How do I enter unfamiliar situations?"
+ },
+ "authorityAsk": {
+  "Emotional": "How does my perspective change over time?",
+  "Sacral": "What feels like a genuine yes?",
+  "Splenic": "What did I notice and what can I verify?",
+  "Ego manifested": "What am I willing to commit to?",
+  "Ego projected": "What do I actually want?",
+  "Self-projected": "What do I hear myself saying?",
+  "Mental / environmental": "Who helps me think clearly?",
+  "Lunar": "What changes as I revisit this?"
+ }
+}

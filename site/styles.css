@@ -112,3 +112,20 @@ input:disabled{opacity:.4}
 .ctas{display:flex;gap:14px;flex-wrap:wrap}
 .match{padding:16px 18px;border:1px solid var(--line)}
 @media (max-width:640px){.row{grid-template-columns:1fr;gap:6px}.nav .btn,.ctas .btn{width:100%;text-align:center}}
+
+/* result colour: each section gets its own accent */
+.panel[class*="a-"]{border-left:4px solid var(--accent);background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 9%,transparent),transparent 55%)}
+.panel[class*="a-"] .eyebrow{color:var(--accent)}
+.a-gold{--accent:#C8A55A}.a-violet{--accent:#B7A9E6}.a-rose{--accent:#E8A092}.a-sky{--accent:#8FBFE0}.a-ember{--accent:#E8905F}.a-leaf{--accent:#A3BC7C}
+.sky{display:flex;flex-wrap:wrap;justify-content:center;gap:22px 34px;margin:34px auto 40px;max-width:900px}
+.skyc{margin:0;text-align:center;width:min(230px,44%);min-width:170px}
+.skyc svg{display:block;margin:0 auto 10px}
+.skyc figcaption{display:grid;gap:3px;font-family:var(--head)}
+.skyc b{font-size:17px}
+.skyc .role{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.skyc .means{font-family:var(--body);font-size:16px;line-height:1.35}
+.skyc[data-el=fire] b,.skyc[data-el=fire] .means{color:#E8905F}.skyc[data-el=earth] b,.skyc[data-el=earth] .means{color:#A3BC7C}
+.skyc[data-el=air] b,.skyc[data-el=air] .means{color:#8FBFE0}.skyc[data-el=water] b,.skyc[data-el=water] .means{color:#6FBFB8}
+.design .why{color:var(--muted)}.design .q{font-style:italic;color:var(--leaf)}
+.jh{margin:22px 0 8px;font-size:20px}
+.prompts{margin:0 0 18px;padding-left:1.2em}.prompts li{margin:8px 0;font-size:19px;font-style:italic;color:var(--leaf)}

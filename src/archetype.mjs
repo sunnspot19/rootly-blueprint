@@ -40,7 +40,11 @@ export function matchArchetype(ctx) {
     const a = ctx.answers || {};
     if (r.q1?.includes(a.q1)) { ans += 2; hits.ans.push('q1'); }
     if (r.q2?.includes(a.q2)) { ans += 1.5; hits.ans.push('q2'); }
-    for (const k of a.q3 || []) if (r.q3?.includes(k)) { ans += 1; hits.ans.push('q3'); }
+    // Question 3 is pick-any. Each pick is worth 1 point for up to two picks, then the same 2 points are
+    // shared across all picks, so ticking every box can't favour an archetype just because it lists more topics.
+    const picks = a.q3 || [];
+    const per = picks.length <= 2 ? 1 : 2 / picks.length;
+    for (const k of picks) if (r.q3?.includes(k)) { ans += per; hits.ans.push('q3'); }
     if (r.role?.includes(a.q4)) { ans += 1; hits.ans.push('q4'); }
     const total = Math.min(astro, CAP.astro) + Math.min(hd, CAP.hd) + Math.min(ans, CAP.ans);
     return { name, order, total, astro, hd, ans, hits };

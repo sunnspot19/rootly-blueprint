@@ -1,0 +1,17 @@
+import { DateTime } from 'luxon';
+import tzlookup from 'tz-lookup';
+import { computeChart } from './chart.mjs';
+const lat = 31.5497, lng = 74.3436;
+const zone = tzlookup(lat, lng);
+const dt = DateTime.fromObject({ year: 1985, month: 12, day: 12, hour: 18, minute: 30 }, { zone });
+console.log('zone', zone, 'offset', dt.offset / 60, 'utc', dt.toUTC().toISO());
+const c = computeChart({ birthUTC: dt.toUTC().toJSDate(), lat, lng });
+const hd = c.humanDesign;
+console.log(c.astrology.sun, c.astrology.moon, c.astrology.rising);
+console.log(hd.type, '|', hd.authority, '|', hd.profile);
+console.log('design date', hd.designDate.toISOString());
+console.log('P Sun/Earth', hd.personality.Sun, hd.personality.Earth);
+console.log('gates', hd.gates.join(','));
+console.log('channels', hd.channels.map(x => x.join('-')).join(' '));
+console.log('centers', hd.definedCenters.join(','));
+console.log('gene keys', c.geneKeys);

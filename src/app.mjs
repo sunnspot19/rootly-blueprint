@@ -3,6 +3,7 @@ import tzlookup from 'tz-lookup';
 import { computeChart, computeChartUnknownTime, signOf } from '../engine/chart.mjs';
 import { matchArchetype } from './archetype.mjs';
 import { motifSvg } from './motifs.mjs';
+import { signEmblem, elementOf } from './signs.mjs';
 import archetypes12 from '../site/data/archetypes12.json';
 import { heroArt } from './heroart.mjs';
 import lens from '../site/data/lens.json';
@@ -175,7 +176,7 @@ function buildReport(name, res, chosenType, answers) {
     moonS ? `<p><strong>Moon in ${esc(moonS)}.</strong> ${esc(copy.moonKnow[moonS])}</p>` : '',
     auth ? `<p><strong>${esc(auth)} authority.</strong> ${esc(copy.authority[auth])}</p>` : '',
     !moonS && !auth ? `<p>Without your birth time, I can't see your Moon or authority. Here's a starting point: ${esc(copy.theme[sunS] ? 'your Sun in ' + sunS + ' points to ' + copy.theme[sunS] + '.' : '')}</p>` : '',
-    `<p class="tiny">These are impressions to get curious about, not proof. Check them against facts and people who know.</p>`,
+    `<p class="tiny">Treat these as impressions to get curious about, not proof.</p>`,
   ].join('');
 
   const nurture = [
@@ -190,41 +191,56 @@ function buildReport(name, res, chosenType, answers) {
   const learn = [
     `<p><strong>Mercury in ${esc(mercS)}.</strong> ${esc(copy.mercury[mercS])}</p>`,
     profLine,
-    `<p>When you explore ${esc(who.learn)}, Rootly's <strong>${esc(five.rootlyFeature)}</strong> is a good place to start.</p>`,
   ].join('');
 
+  const joinList = (t) => { const a = t.split(',').map((x) => x.trim()); return a.length > 1 ? a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] : t; };
   const q2 = copy.q2echo[answers.q2] ? `<p>${esc(copy.q2echo[answers.q2])}</p>` : '';
   const blind = `<p>One thing worth a gentle look: ${esc(lc(A.blind))}</p>${q2}<p class="tiny">An invitation to reflect, not a flaw.</p>`;
 
-  const practice = `<p>${esc(A.practice)}</p><p class="ask">${esc(A.question)}</p>`;
+  // Journal prompts: one from the archetype, one from the authority, one from the Moon (or Sun) sign.
+  const prompts = [A.question];
+  if (auth && lens.authorityAsk[auth]) prompts.push(lens.authorityAsk[auth]);
+  const promptSign = moonS || sunS;
+  if (lens.signs[promptSign]) prompts.push(lens.signs[promptSign].ask);
+  const practice = `<p>${esc(A.practice)}</p>
+    <h3 class="jh">Journal on it</h3>
+    <ol class="prompts">${prompts.map((q) => `<li>${esc(q)}</li>`).join('')}</ol>
+    <div class="ctas"><button class="btn" id="copy-prompts" type="button">Copy my prompts</button><button class="btn ghost" id="save-prompts" type="button">Save as a note</button></div>
+    <p class="tiny" id="prompt-note" hidden></p>
+    <p class="tiny">Use these for choices that aren't urgent. If something worries you, talk to a professional now.</p>`;
+  window.__prompts = { name, arch, prompts };
 
-  // The design behind the archetype: every item below is a placement that was calculated for this chart.
+  // The design behind the archetype: why these placements and answers point here. This never repeats the
+  // text shown above; it names what matched and what that kind of placement tends to do.
   const items = [];
-  const th = (s) => copy.theme[s];
   const astroHits = match.hits.astro.length ? match.hits.astro : [{ label: 'Sun', sign: sunS }];
-  // Group placements by sign so a repeated sign (e.g. several in Sagittarius) is explained once,
-  // then each planet gets its own line and its own question.
-  const PLANET_LINE = { Sun: 'how you express who you are', Moon: 'what helps you feel supported and how you care', Rising: 'how you walk into new situations', Mercury: 'how you think, ask and exchange ideas', 'North Node': 'the direction you may be growing toward' };
-  const joinList = (t) => { const a = t.split(',').map((x) => x.trim()); return a.length > 1 ? a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] : t; };
+  const PLANET_LINE = { Sun: 'who you are and how you express it', Moon: 'what helps you feel supported', Rising: 'how you walk into new situations', Mercury: 'how you think, ask and trade ideas', 'North Node': 'the direction you may be growing toward' };
   const bySign = new Map();
   for (const h of astroHits.slice(0, 4)) { if (!bySign.has(h.sign)) bySign.set(h.sign, []); bySign.get(h.sign).push(h.label); }
+  const nm = (l) => (l.length > 1 ? l.slice(0, -1).join(', ') + ' and ' + l[l.length - 1] : l[0]);
   for (const [sg, labels] of bySign) {
-    const L = lens.signs[sg]; if (!L) continue;
-    const [main, edge] = L.lens.split(';').map((x) => x.trim());
-    const names = labels.length > 1 ? labels.slice(0, -1).join(', ') + ' and ' + labels[labels.length - 1] : labels[0];
-    const lines = labels.map((lb) => `<li class="sub"><em>${esc(lb)}</em>: ${esc(PLANET_LINE[lb] || '')}. ${esc(lens.planetAsk[lb === 'Rising' ? 'Ascendant' : lb] || '')}</li>`).join('');
-    items.push(`<li><strong>${esc(names)} in ${esc(sg)}.</strong> ${esc(sg)} brings ${esc(joinList(main.toLowerCase()))}${edge ? `, and its growth edge is to ${esc(edge.replace(/^explore\s*/i, 'look at '))}` : ''}.<ul>${lines}</ul></li>`);
+    const lines = labels.map((lb) => `<li class="sub"><em>${esc(lb)}</em> is ${esc(PLANET_LINE[lb] || '')}. <span class="q">${esc(lens.planetAsk[lb === 'Rising' ? 'Ascendant' : lb] || '')}</span></li>`).join('');
+    items.push(`<li><strong>${esc(nm(labels))} in ${esc(sg)}.</strong><ul>${lines}</ul></li>`);
   }
-  const hdHits = match.hits.hd.length ? match.hits.hd : [{ label: 'Type', value: type }];
-  for (const h of hdHits.slice(0, 5 - items.length)) {
-    const txt = h.label === 'Type' ? copy.typeNurture[h.value] : h.label === 'Authority' ? copy.authority[h.value] : `You may learn through ${copy.profileLine[h.value.split('/')[0]]} and ${copy.profileLine[h.value.split('/')[1]]}.`;
-    items.push(`<li><strong>${esc(h.label === 'Profile' ? h.value + ' profile' : h.label === 'Authority' ? h.value + ' authority' : h.value)}.</strong> ${esc(txt)}</li>`);
-  }
-  if (match.hits.ans.length) items.push(`<li><strong>Your answers.</strong> What you told us pointed the same way.</li>`);
+  if (match.hits.astro.length) items.push(`<li class="why">${esc(A.whyAstro)}</li>`);
+  const hdNames = (match.hits.hd.length ? match.hits.hd : []).map((h) => (h.label === 'Profile' ? h.value + ' profile' : h.label === 'Authority' ? h.value + ' authority' : h.value));
+  if (hdNames.length) items.push(`<li><strong>${esc(nm(hdNames))}.</strong> <span class="why">${esc(A.whyHd)}</span></li>`);
+  const Q1 = { research: 'research everything you can', instinct: 'notice your first instinct, then dig further', trust: 'ask someone you trust', beneath: 'look at what is happening beneath the surface', natural: 'explore natural and holistic options' };
+  const ansBits = [];
+  if (match.hits.ans.includes('q1') && Q1[answers.q1]) ansBits.push(`When a health question comes up, you ${Q1[answers.q1]}.`);
+  if (match.hits.ans.includes('q3') && (answers.q3 || []).length) ansBits.push(`You want to explore ${nm((answers.q3 || []).slice(0, 3).map((k) => Q3_LABELS[k]).filter(Boolean).map(lc))}.`);
+  if (ansBits.length) items.push(`<li><strong>In your own words.</strong> ${esc(ansBits.join(' '))}</li>`);
   const design = `<details class="design"><summary>The design behind your archetype</summary>
     <ul>${items.join('')}</ul>
     <p class="tiny">Your archetype comes from what repeats across your chart, your Human Design and your answers. No single placement decides it.</p>
     </details>`;
+
+  // Your sky: one picture per placement, drawn for the sign it falls in.
+  const sky = [['Sun', 'who you are', sunS], moonS ? ['Moon', 'what you need', moonS] : null, risingS ? ['Rising', 'how you arrive', risingS] : null].filter(Boolean)
+    .map(([lb, role, sg]) => {
+      const L = lens.signs[sg]; const main = L ? L.lens.split(';')[0].trim().toLowerCase() : '';
+      return `<figure class="skyc" data-el="${elementOf(sg)}">${signEmblem(sg, 104)}<figcaption><b>${esc(lb)} in ${esc(sg)}</b><span class="role">${esc(role)}</span><span class="means">${esc(joinList(main))}</span></figcaption></figure>`;
+    }).join('');
 
   const html = `
   <section class="result" aria-live="polite">
@@ -236,12 +252,13 @@ function buildReport(name, res, chosenType, answers) {
       <p class="desc">${esc(A.description)}</p>
       ${notice}
     </div>
-    <div class="panel"><p class="eyebrow">Your natural strengths</p><h2>Three things you may bring</h2>${strengths}</div>
-    <div class="panel"><p class="eyebrow">How you experience your inner knowing</p><h2>What your inner knowing might feel like</h2>${knowing}</div>
-    <div class="panel"><p class="eyebrow">How you naturally nurture</p><h2>How you care</h2>${nurture}</div>
-    <div class="panel"><p class="eyebrow">How you best learn and explore wellness</p><h2>How you take it in</h2>${learn}</div>
-    <div class="panel"><p class="eyebrow">Your potential blind spot</p><h2>Something to reflect on</h2>${blind}</div>
-    <div class="panel"><p class="eyebrow">Your personalized Rooted practice</p><h2>One small thing to try</h2>${practice}</div>
+    <div class="sky" aria-label="Your sky at a glance">${sky}</div>
+    <div class="panel a-gold"><p class="eyebrow">Your natural strengths</p><h2>Three things you may bring</h2>${strengths}</div>
+    <div class="panel a-violet"><p class="eyebrow">How you experience your inner knowing</p><h2>What your inner knowing might feel like</h2>${knowing}</div>
+    <div class="panel a-rose"><p class="eyebrow">How you naturally nurture</p><h2>How you care</h2>${nurture}</div>
+    <div class="panel a-sky"><p class="eyebrow">How you best learn and explore wellness</p><h2>How you take it in</h2>${learn}</div>
+    <div class="panel a-ember"><p class="eyebrow">Your potential blind spot</p><h2>Something to reflect on</h2>${blind}</div>
+    <div class="panel a-leaf"><p class="eyebrow">Your personalized Rooted practice</p><h2>One small thing to try</h2>${practice}</div>
     <div class="panel">${design}</div>
     <div class="panel affirm"><p class="eyebrow">Your personalized affirmation</p><p class="big2">${esc(A.affirmation)}</p></div>
     <div class="panel cta">
@@ -385,6 +402,10 @@ function init() {
         out.scrollIntoView({ behavior: 'smooth', block: 'start' });
         sendLead({ ...lead, momArchetype: r.momArch5, healingArchetype: r.arch });
         track('report_generated');
+        const note = $('#prompt-note');
+        const promptText = () => { const p = window.__prompts; return `${p.name}'s journal prompts, ${p.arch}\n\n` + p.prompts.map((q, i) => `${i + 1}. ${q}`).join('\n\n') + '\n\nFrom Rootly. Symbolic prompts for reflection, not medical advice.'; };
+        $('#copy-prompts')?.addEventListener('click', async () => { try { await navigator.clipboard.writeText(promptText()); note.textContent = 'Copied.'; } catch { note.textContent = 'Copy failed. Select the text and copy it.'; } note.hidden = false; track('prompts_copy'); });
+        $('#save-prompts')?.addEventListener('click', () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([promptText()], { type: 'text/plain' })); a.download = 'my-rooted-journal-prompts.txt'; a.click(); note.textContent = 'Saved to your downloads.'; note.hidden = false; track('prompts_save'); });
         $('#waitlist')?.addEventListener('click', (ev) => { sendLead({ ...lead, waitlist: true, momArchetype: r.momArch5, healingArchetype: r.arch }); ev.target.disabled = true; $('#waitlist-note').hidden = false; });
         if (answers.q4 === 'mother') setupKids(r.momArch5, email, marketing);
       };
