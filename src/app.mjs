@@ -400,7 +400,8 @@ function init() {
         const r = buildReport(name, res, type, answers);
         out.innerHTML = r.html;
         out.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        sendLead({ ...lead, momArchetype: r.momArch5, healingArchetype: r.arch });
+        // Prompts go with this first save only, so the results email goes out once (not again on waitlist clicks).
+        sendLead({ ...lead, momArchetype: r.momArch5, healingArchetype: r.arch, journalPrompts: window.__prompts.prompts.map((q, i) => `${i + 1}. ${q}`).join('\n\n') });
         track('report_generated');
         const note = $('#prompt-note');
         const promptText = () => { const p = window.__prompts; return `${p.name}'s journal prompts, ${p.arch}\n\n` + p.prompts.map((q, i) => `${i + 1}. ${q}`).join('\n\n') + '\n\nFrom Rootly. Symbolic prompts for reflection, not medical advice.'; };

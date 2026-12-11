@@ -36,6 +36,8 @@ export default async (req) => {
   if (body.role) fields['Role'] = clean(body.role, 30);
   if (body.waitlist === true) fields['Premium Waitlist'] = true;
   if (body.gapLine) fields['Gap Line'] = String(body.gapLine).slice(0, 1500);
+  // The three journal prompts. An Airtable automation emails these when the row is created.
+  if (body.journalPrompts) fields['Journal Prompts'] = String(body.journalPrompts).slice(0, 3000);
 
   const post = (f, typecast) => fetch(`https://api.airtable.com/v0/${BASE_ID}/${TABLE_ID}`, {
     method: 'POST',
